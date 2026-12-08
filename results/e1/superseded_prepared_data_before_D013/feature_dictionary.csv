@@ -1,0 +1,1052 @@
+column,role,group,log1p_in_scaled_models
+user_id,excluded,label / identifier / post-annotation outcome (§3.3),False
+hate,excluded,label / identifier / post-annotation outcome (§3.3),False
+hate_neigh,excluded,label / identifier / post-annotation outcome (§3.3),False
+normal_neigh,excluded,label / identifier / post-annotation outcome (§3.3),False
+statuses_count,B,activity,True
+followers_count,B,activity,True
+followees_count,B,activity,True
+favorites_count,B,activity,True
+listed_count,B,activity,True
+betweenness,B,network,True
+eigenvector,B,network,True
+in_degree,B,network,True
+out_degree,B,network,True
+negotiate_empath,T,text-derived,False
+vehicle_empath,T,text-derived,False
+science_empath,T,text-derived,False
+timidity_empath,T,text-derived,False
+gain_empath,T,text-derived,False
+swearing_terms_empath,T,text-derived,False
+office_empath,T,text-derived,False
+tourism_empath,T,text-derived,False
+computer_empath,T,text-derived,False
+violence_empath,T,text-derived,False
+horror_empath,T,text-derived,False
+dispute_empath,T,text-derived,False
+sadness_empath,T,text-derived,False
+internet_empath,T,text-derived,False
+college_empath,T,text-derived,False
+attractive_empath,T,text-derived,False
+plant_empath,T,text-derived,False
+technology_empath,T,text-derived,False
+reading_empath,T,text-derived,False
+deception_empath,T,text-derived,False
+ancient_empath,T,text-derived,False
+ship_empath,T,text-derived,False
+messaging_empath,T,text-derived,False
+surprise_empath,T,text-derived,False
+occupation_empath,T,text-derived,False
+hearing_empath,T,text-derived,False
+furniture_empath,T,text-derived,False
+restaurant_empath,T,text-derived,False
+domestic_work_empath,T,text-derived,False
+art_empath,T,text-derived,False
+pet_empath,T,text-derived,False
+air_travel_empath,T,text-derived,False
+dance_empath,T,text-derived,False
+healing_empath,T,text-derived,False
+smell_empath,T,text-derived,False
+sympathy_empath,T,text-derived,False
+anger_empath,T,text-derived,False
+neglect_empath,T,text-derived,False
+farming_empath,T,text-derived,False
+clothing_empath,T,text-derived,False
+wedding_empath,T,text-derived,False
+envy_empath,T,text-derived,False
+speaking_empath,T,text-derived,False
+fight_empath,T,text-derived,False
+payment_empath,T,text-derived,False
+toy_empath,T,text-derived,False
+giving_empath,T,text-derived,False
+alcohol_empath,T,text-derived,False
+affection_empath,T,text-derived,False
+friends_empath,T,text-derived,False
+legend_empath,T,text-derived,False
+suffering_empath,T,text-derived,False
+programming_empath,T,text-derived,False
+military_empath,T,text-derived,False
+party_empath,T,text-derived,False
+beauty_empath,T,text-derived,False
+white_collar_job_empath,T,text-derived,False
+animal_empath,T,text-derived,False
+philosophy_empath,T,text-derived,False
+meeting_empath,T,text-derived,False
+aggression_empath,T,text-derived,False
+fabric_empath,T,text-derived,False
+terrorism_empath,T,text-derived,False
+swimming_empath,T,text-derived,False
+shame_empath,T,text-derived,False
+confusion_empath,T,text-derived,False
+contentment_empath,T,text-derived,False
+night_empath,T,text-derived,False
+ridicule_empath,T,text-derived,False
+nervousness_empath,T,text-derived,False
+health_empath,T,text-derived,False
+economics_empath,T,text-derived,False
+zest_empath,T,text-derived,False
+order_empath,T,text-derived,False
+medical_emergency_empath,T,text-derived,False
+feminine_empath,T,text-derived,False
+sports_empath,T,text-derived,False
+car_empath,T,text-derived,False
+sexual_empath,T,text-derived,False
+masculine_empath,T,text-derived,False
+youth_empath,T,text-derived,False
+trust_empath,T,text-derived,False
+achievement_empath,T,text-derived,False
+medieval_empath,T,text-derived,False
+journalism_empath,T,text-derived,False
+cleaning_empath,T,text-derived,False
+leisure_empath,T,text-derived,False
+war_empath,T,text-derived,False
+beach_empath,T,text-derived,False
+divine_empath,T,text-derived,False
+urban_empath,T,text-derived,False
+strength_empath,T,text-derived,False
+hate_empath,T,text-derived,False
+stealing_empath,T,text-derived,False
+sound_empath,T,text-derived,False
+musical_empath,T,text-derived,False
+optimism_empath,T,text-derived,False
+negative_emotion_empath,T,text-derived,False
+rural_empath,T,text-derived,False
+weakness_empath,T,text-derived,False
+weather_empath,T,text-derived,False
+sailing_empath,T,text-derived,False
+hiking_empath,T,text-derived,False
+dominant_personality_empath,T,text-derived,False
+torment_empath,T,text-derived,False
+joy_empath,T,text-derived,False
+anonymity_empath,T,text-derived,False
+hipster_empath,T,text-derived,False
+weapon_empath,T,text-derived,False
+irritability_empath,T,text-derived,False
+body_empath,T,text-derived,False
+ocean_empath,T,text-derived,False
+emotional_empath,T,text-derived,False
+crime_empath,T,text-derived,False
+school_empath,T,text-derived,False
+pride_empath,T,text-derived,False
+liquid_empath,T,text-derived,False
+prison_empath,T,text-derived,False
+play_empath,T,text-derived,False
+politics_empath,T,text-derived,False
+driving_empath,T,text-derived,False
+fear_empath,T,text-derived,False
+exasperation_empath,T,text-derived,False
+banking_empath,T,text-derived,False
+worship_empath,T,text-derived,False
+power_empath,T,text-derived,False
+water_empath,T,text-derived,False
+noise_empath,T,text-derived,False
+breaking_empath,T,text-derived,False
+home_empath,T,text-derived,False
+government_empath,T,text-derived,False
+politeness_empath,T,text-derived,False
+heroic_empath,T,text-derived,False
+law_empath,T,text-derived,False
+morning_empath,T,text-derived,False
+lust_empath,T,text-derived,False
+anticipation_empath,T,text-derived,False
+children_empath,T,text-derived,False
+exercise_empath,T,text-derived,False
+traveling_empath,T,text-derived,False
+love_empath,T,text-derived,False
+religion_empath,T,text-derived,False
+wealthy_empath,T,text-derived,False
+cold_empath,T,text-derived,False
+magic_empath,T,text-derived,False
+competing_empath,T,text-derived,False
+vacation_empath,T,text-derived,False
+injury_empath,T,text-derived,False
+leader_empath,T,text-derived,False
+kill_empath,T,text-derived,False
+childish_empath,T,text-derived,False
+death_empath,T,text-derived,False
+appearance_empath,T,text-derived,False
+rage_empath,T,text-derived,False
+royalty_empath,T,text-derived,False
+valuable_empath,T,text-derived,False
+money_empath,T,text-derived,False
+work_empath,T,text-derived,False
+ugliness_empath,T,text-derived,False
+disappointment_empath,T,text-derived,False
+monster_empath,T,text-derived,False
+phone_empath,T,text-derived,False
+dominant_heirarchical_empath,T,text-derived,False
+business_empath,T,text-derived,False
+exotic_empath,T,text-derived,False
+real_estate_empath,T,text-derived,False
+sleep_empath,T,text-derived,False
+celebration_empath,T,text-derived,False
+cooking_empath,T,text-derived,False
+poor_empath,T,text-derived,False
+eating_empath,T,text-derived,False
+shopping_empath,T,text-derived,False
+hygiene_empath,T,text-derived,False
+positive_emotion_empath,T,text-derived,False
+listen_empath,T,text-derived,False
+cheerfulness_empath,T,text-derived,False
+fire_empath,T,text-derived,False
+shape_and_size_empath,T,text-derived,False
+help_empath,T,text-derived,False
+independence_empath,T,text-derived,False
+superhero_empath,T,text-derived,False
+fun_empath,T,text-derived,False
+blue_collar_job_empath,T,text-derived,False
+family_empath,T,text-derived,False
+pain_empath,T,text-derived,False
+music_empath,T,text-derived,False
+writing_empath,T,text-derived,False
+social_media_empath,T,text-derived,False
+fashion_empath,T,text-derived,False
+disgust_empath,T,text-derived,False
+communication_empath,T,text-derived,False
+tool_empath,T,text-derived,False
+warmth_empath,T,text-derived,False
+movement_empath,T,text-derived,False
+sentiment,T,text-derived,False
+subjectivity,T,text-derived,False
+0_glove,T,text-derived,False
+1_glove,T,text-derived,False
+2_glove,T,text-derived,False
+3_glove,T,text-derived,False
+4_glove,T,text-derived,False
+5_glove,T,text-derived,False
+6_glove,T,text-derived,False
+7_glove,T,text-derived,False
+8_glove,T,text-derived,False
+9_glove,T,text-derived,False
+10_glove,T,text-derived,False
+11_glove,T,text-derived,False
+12_glove,T,text-derived,False
+13_glove,T,text-derived,False
+14_glove,T,text-derived,False
+15_glove,T,text-derived,False
+16_glove,T,text-derived,False
+17_glove,T,text-derived,False
+18_glove,T,text-derived,False
+19_glove,T,text-derived,False
+20_glove,T,text-derived,False
+21_glove,T,text-derived,False
+22_glove,T,text-derived,False
+23_glove,T,text-derived,False
+24_glove,T,text-derived,False
+25_glove,T,text-derived,False
+26_glove,T,text-derived,False
+27_glove,T,text-derived,False
+28_glove,T,text-derived,False
+29_glove,T,text-derived,False
+30_glove,T,text-derived,False
+31_glove,T,text-derived,False
+32_glove,T,text-derived,False
+33_glove,T,text-derived,False
+34_glove,T,text-derived,False
+35_glove,T,text-derived,False
+36_glove,T,text-derived,False
+37_glove,T,text-derived,False
+38_glove,T,text-derived,False
+39_glove,T,text-derived,False
+40_glove,T,text-derived,False
+41_glove,T,text-derived,False
+42_glove,T,text-derived,False
+43_glove,T,text-derived,False
+44_glove,T,text-derived,False
+45_glove,T,text-derived,False
+46_glove,T,text-derived,False
+47_glove,T,text-derived,False
+48_glove,T,text-derived,False
+49_glove,T,text-derived,False
+50_glove,T,text-derived,False
+51_glove,T,text-derived,False
+52_glove,T,text-derived,False
+53_glove,T,text-derived,False
+54_glove,T,text-derived,False
+55_glove,T,text-derived,False
+56_glove,T,text-derived,False
+57_glove,T,text-derived,False
+58_glove,T,text-derived,False
+59_glove,T,text-derived,False
+60_glove,T,text-derived,False
+61_glove,T,text-derived,False
+62_glove,T,text-derived,False
+63_glove,T,text-derived,False
+64_glove,T,text-derived,False
+65_glove,T,text-derived,False
+66_glove,T,text-derived,False
+67_glove,T,text-derived,False
+68_glove,T,text-derived,False
+69_glove,T,text-derived,False
+70_glove,T,text-derived,False
+71_glove,T,text-derived,False
+72_glove,T,text-derived,False
+73_glove,T,text-derived,False
+74_glove,T,text-derived,False
+75_glove,T,text-derived,False
+76_glove,T,text-derived,False
+77_glove,T,text-derived,False
+78_glove,T,text-derived,False
+79_glove,T,text-derived,False
+80_glove,T,text-derived,False
+81_glove,T,text-derived,False
+82_glove,T,text-derived,False
+83_glove,T,text-derived,False
+84_glove,T,text-derived,False
+85_glove,T,text-derived,False
+86_glove,T,text-derived,False
+87_glove,T,text-derived,False
+88_glove,T,text-derived,False
+89_glove,T,text-derived,False
+90_glove,T,text-derived,False
+91_glove,T,text-derived,False
+92_glove,T,text-derived,False
+93_glove,T,text-derived,False
+94_glove,T,text-derived,False
+95_glove,T,text-derived,False
+96_glove,T,text-derived,False
+97_glove,T,text-derived,False
+98_glove,T,text-derived,False
+99_glove,T,text-derived,False
+100_glove,T,text-derived,False
+101_glove,T,text-derived,False
+102_glove,T,text-derived,False
+103_glove,T,text-derived,False
+104_glove,T,text-derived,False
+105_glove,T,text-derived,False
+106_glove,T,text-derived,False
+107_glove,T,text-derived,False
+108_glove,T,text-derived,False
+109_glove,T,text-derived,False
+110_glove,T,text-derived,False
+111_glove,T,text-derived,False
+112_glove,T,text-derived,False
+113_glove,T,text-derived,False
+114_glove,T,text-derived,False
+115_glove,T,text-derived,False
+116_glove,T,text-derived,False
+117_glove,T,text-derived,False
+118_glove,T,text-derived,False
+119_glove,T,text-derived,False
+120_glove,T,text-derived,False
+121_glove,T,text-derived,False
+122_glove,T,text-derived,False
+123_glove,T,text-derived,False
+124_glove,T,text-derived,False
+125_glove,T,text-derived,False
+126_glove,T,text-derived,False
+127_glove,T,text-derived,False
+128_glove,T,text-derived,False
+129_glove,T,text-derived,False
+130_glove,T,text-derived,False
+131_glove,T,text-derived,False
+132_glove,T,text-derived,False
+133_glove,T,text-derived,False
+134_glove,T,text-derived,False
+135_glove,T,text-derived,False
+136_glove,T,text-derived,False
+137_glove,T,text-derived,False
+138_glove,T,text-derived,False
+139_glove,T,text-derived,False
+140_glove,T,text-derived,False
+141_glove,T,text-derived,False
+142_glove,T,text-derived,False
+143_glove,T,text-derived,False
+144_glove,T,text-derived,False
+145_glove,T,text-derived,False
+146_glove,T,text-derived,False
+147_glove,T,text-derived,False
+148_glove,T,text-derived,False
+149_glove,T,text-derived,False
+150_glove,T,text-derived,False
+151_glove,T,text-derived,False
+152_glove,T,text-derived,False
+153_glove,T,text-derived,False
+154_glove,T,text-derived,False
+155_glove,T,text-derived,False
+156_glove,T,text-derived,False
+157_glove,T,text-derived,False
+158_glove,T,text-derived,False
+159_glove,T,text-derived,False
+160_glove,T,text-derived,False
+161_glove,T,text-derived,False
+162_glove,T,text-derived,False
+163_glove,T,text-derived,False
+164_glove,T,text-derived,False
+165_glove,T,text-derived,False
+166_glove,T,text-derived,False
+167_glove,T,text-derived,False
+168_glove,T,text-derived,False
+169_glove,T,text-derived,False
+170_glove,T,text-derived,False
+171_glove,T,text-derived,False
+172_glove,T,text-derived,False
+173_glove,T,text-derived,False
+174_glove,T,text-derived,False
+175_glove,T,text-derived,False
+176_glove,T,text-derived,False
+177_glove,T,text-derived,False
+178_glove,T,text-derived,False
+179_glove,T,text-derived,False
+180_glove,T,text-derived,False
+181_glove,T,text-derived,False
+182_glove,T,text-derived,False
+183_glove,T,text-derived,False
+184_glove,T,text-derived,False
+185_glove,T,text-derived,False
+186_glove,T,text-derived,False
+187_glove,T,text-derived,False
+188_glove,T,text-derived,False
+189_glove,T,text-derived,False
+190_glove,T,text-derived,False
+191_glove,T,text-derived,False
+192_glove,T,text-derived,False
+193_glove,T,text-derived,False
+194_glove,T,text-derived,False
+195_glove,T,text-derived,False
+196_glove,T,text-derived,False
+197_glove,T,text-derived,False
+198_glove,T,text-derived,False
+199_glove,T,text-derived,False
+200_glove,T,text-derived,False
+201_glove,T,text-derived,False
+202_glove,T,text-derived,False
+203_glove,T,text-derived,False
+204_glove,T,text-derived,False
+205_glove,T,text-derived,False
+206_glove,T,text-derived,False
+207_glove,T,text-derived,False
+208_glove,T,text-derived,False
+209_glove,T,text-derived,False
+210_glove,T,text-derived,False
+211_glove,T,text-derived,False
+212_glove,T,text-derived,False
+213_glove,T,text-derived,False
+214_glove,T,text-derived,False
+215_glove,T,text-derived,False
+216_glove,T,text-derived,False
+217_glove,T,text-derived,False
+218_glove,T,text-derived,False
+219_glove,T,text-derived,False
+220_glove,T,text-derived,False
+221_glove,T,text-derived,False
+222_glove,T,text-derived,False
+223_glove,T,text-derived,False
+224_glove,T,text-derived,False
+225_glove,T,text-derived,False
+226_glove,T,text-derived,False
+227_glove,T,text-derived,False
+228_glove,T,text-derived,False
+229_glove,T,text-derived,False
+230_glove,T,text-derived,False
+231_glove,T,text-derived,False
+232_glove,T,text-derived,False
+233_glove,T,text-derived,False
+234_glove,T,text-derived,False
+235_glove,T,text-derived,False
+236_glove,T,text-derived,False
+237_glove,T,text-derived,False
+238_glove,T,text-derived,False
+239_glove,T,text-derived,False
+240_glove,T,text-derived,False
+241_glove,T,text-derived,False
+242_glove,T,text-derived,False
+243_glove,T,text-derived,False
+244_glove,T,text-derived,False
+245_glove,T,text-derived,False
+246_glove,T,text-derived,False
+247_glove,T,text-derived,False
+248_glove,T,text-derived,False
+249_glove,T,text-derived,False
+250_glove,T,text-derived,False
+251_glove,T,text-derived,False
+252_glove,T,text-derived,False
+253_glove,T,text-derived,False
+254_glove,T,text-derived,False
+255_glove,T,text-derived,False
+256_glove,T,text-derived,False
+257_glove,T,text-derived,False
+258_glove,T,text-derived,False
+259_glove,T,text-derived,False
+260_glove,T,text-derived,False
+261_glove,T,text-derived,False
+262_glove,T,text-derived,False
+263_glove,T,text-derived,False
+264_glove,T,text-derived,False
+265_glove,T,text-derived,False
+266_glove,T,text-derived,False
+267_glove,T,text-derived,False
+268_glove,T,text-derived,False
+269_glove,T,text-derived,False
+270_glove,T,text-derived,False
+271_glove,T,text-derived,False
+272_glove,T,text-derived,False
+273_glove,T,text-derived,False
+274_glove,T,text-derived,False
+275_glove,T,text-derived,False
+276_glove,T,text-derived,False
+277_glove,T,text-derived,False
+278_glove,T,text-derived,False
+279_glove,T,text-derived,False
+280_glove,T,text-derived,False
+281_glove,T,text-derived,False
+282_glove,T,text-derived,False
+283_glove,T,text-derived,False
+284_glove,T,text-derived,False
+285_glove,T,text-derived,False
+286_glove,T,text-derived,False
+287_glove,T,text-derived,False
+288_glove,T,text-derived,False
+289_glove,T,text-derived,False
+290_glove,T,text-derived,False
+291_glove,T,text-derived,False
+292_glove,T,text-derived,False
+293_glove,T,text-derived,False
+294_glove,T,text-derived,False
+295_glove,T,text-derived,False
+296_glove,T,text-derived,False
+297_glove,T,text-derived,False
+298_glove,T,text-derived,False
+299_glove,T,text-derived,False
+number_hashtags,replaced,count → rate over n collected tweets (rule D3),False
+hashtags,excluded,rule D4: hashtag text,False
+tweet_number,replaced,count → rate over n collected tweets (rule D3),False
+retweet_number,replaced,count → rate over n collected tweets (rule D3),False
+quote_number,replaced,count → rate over n collected tweets (rule D3),False
+status_length,T,text-derived,False
+number_urls,replaced,count → rate over n collected tweets (rule D3),False
+baddies,replaced,count → rate over n collected tweets (rule D3),False
+mentions,replaced,count → rate over n collected tweets (rule D3),False
+is_50,excluded,label / identifier / post-annotation outcome (§3.3),False
+is_63,excluded,label / identifier / post-annotation outcome (§3.3),False
+is_50_2,excluded,label / identifier / post-annotation outcome (§3.3),False
+is_63_2,excluded,label / identifier / post-annotation outcome (§3.3),False
+time_diff,B,timing,True
+time_diff_median,B,timing,True
+created_at,sensitivity S1 only,rule D1: missingness tied to suspension/deletion,False
+c_statuses_count,sensitivity S3 only,neighbour average (§3.3),False
+c_followers_count,sensitivity S3 only,neighbour average (§3.3),False
+c_followees_count,sensitivity S3 only,neighbour average (§3.3),False
+c_favorites_count,sensitivity S3 only,neighbour average (§3.3),False
+c_listed_count,sensitivity S3 only,neighbour average (§3.3),False
+c_time_diff,sensitivity S3 only,neighbour average (§3.3),False
+c_time_diff_median,sensitivity S3 only,neighbour average (§3.3),False
+c_betweenness,sensitivity S3 only,neighbour average (§3.3),False
+c_eigenvector,sensitivity S3 only,neighbour average (§3.3),False
+c_in_degree,sensitivity S3 only,neighbour average (§3.3),False
+c_out_degree,sensitivity S3 only,neighbour average (§3.3),False
+c_sentiment,sensitivity S3 only,neighbour average (§3.3),False
+c_number_hashtags,sensitivity S3 only,neighbour average (§3.3),False
+c_tweet_number,sensitivity S3 only,neighbour average (§3.3),False
+c_retweet_number,sensitivity S3 only,neighbour average (§3.3),False
+c_quote_number,sensitivity S3 only,neighbour average (§3.3),False
+c_status_length,sensitivity S3 only,neighbour average (§3.3),False
+c_number_urls,sensitivity S3 only,neighbour average (§3.3),False
+c_baddies,sensitivity S3 only,neighbour average (§3.3),False
+c_mentions,sensitivity S3 only,neighbour average (§3.3),False
+c_0_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_1_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_2_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_3_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_4_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_5_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_6_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_7_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_8_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_9_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_10_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_11_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_12_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_13_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_14_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_15_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_16_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_17_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_18_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_19_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_20_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_21_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_22_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_23_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_24_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_25_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_26_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_27_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_28_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_29_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_30_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_31_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_32_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_33_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_34_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_35_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_36_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_37_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_38_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_39_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_40_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_41_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_42_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_43_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_44_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_45_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_46_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_47_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_48_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_49_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_50_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_51_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_52_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_53_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_54_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_55_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_56_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_57_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_58_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_59_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_60_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_61_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_62_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_63_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_64_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_65_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_66_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_67_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_68_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_69_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_70_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_71_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_72_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_73_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_74_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_75_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_76_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_77_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_78_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_79_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_80_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_81_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_82_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_83_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_84_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_85_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_86_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_87_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_88_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_89_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_90_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_91_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_92_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_93_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_94_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_95_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_96_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_97_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_98_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_99_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_100_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_101_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_102_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_103_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_104_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_105_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_106_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_107_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_108_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_109_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_110_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_111_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_112_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_113_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_114_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_115_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_116_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_117_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_118_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_119_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_120_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_121_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_122_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_123_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_124_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_125_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_126_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_127_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_128_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_129_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_130_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_131_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_132_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_133_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_134_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_135_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_136_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_137_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_138_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_139_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_140_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_141_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_142_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_143_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_144_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_145_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_146_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_147_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_148_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_149_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_150_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_151_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_152_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_153_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_154_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_155_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_156_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_157_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_158_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_159_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_160_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_161_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_162_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_163_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_164_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_165_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_166_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_167_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_168_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_169_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_170_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_171_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_172_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_173_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_174_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_175_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_176_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_177_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_178_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_179_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_180_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_181_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_182_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_183_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_184_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_185_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_186_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_187_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_188_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_189_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_190_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_191_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_192_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_193_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_194_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_195_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_196_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_197_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_198_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_199_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_200_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_201_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_202_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_203_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_204_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_205_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_206_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_207_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_208_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_209_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_210_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_211_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_212_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_213_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_214_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_215_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_216_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_217_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_218_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_219_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_220_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_221_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_222_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_223_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_224_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_225_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_226_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_227_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_228_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_229_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_230_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_231_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_232_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_233_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_234_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_235_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_236_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_237_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_238_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_239_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_240_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_241_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_242_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_243_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_244_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_245_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_246_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_247_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_248_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_249_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_250_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_251_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_252_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_253_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_254_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_255_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_256_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_257_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_258_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_259_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_260_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_261_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_262_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_263_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_264_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_265_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_266_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_267_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_268_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_269_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_270_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_271_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_272_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_273_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_274_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_275_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_276_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_277_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_278_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_279_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_280_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_281_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_282_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_283_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_284_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_285_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_286_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_287_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_288_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_289_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_290_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_291_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_292_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_293_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_294_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_295_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_296_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_297_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_298_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_299_glove,sensitivity S3 only,neighbour average (§3.3),False
+c_traveling_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_fashion_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_sadness_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_fun_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_noise_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_phone_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_cold_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_driving_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_love_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_weather_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_magic_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_messaging_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_appearance_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_cooking_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_contentment_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_business_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_art_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_politics_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_pain_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_ocean_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_economics_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_lust_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_philosophy_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_communication_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_giving_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_kill_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_sleep_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_sound_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_leisure_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_body_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_law_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_pet_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_fear_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_affection_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_stealing_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_vacation_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_children_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_swearing_terms_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_independence_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_leader_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_toy_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_animal_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_monster_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_masculine_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_crime_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_health_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_valuable_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_legend_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_rage_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_writing_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_beauty_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_hipster_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_irritability_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_negotiate_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_work_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_meeting_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_worship_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_reading_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_neglect_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_youth_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_swimming_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_medical_emergency_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_white_collar_job_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_banking_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_zest_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_sports_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_social_media_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_morning_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_positive_emotion_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_breaking_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_hygiene_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_dance_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_aggression_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_computer_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_night_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_horror_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_military_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_optimism_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_exasperation_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_exercise_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_emotional_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_celebration_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_dispute_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_music_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_torment_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_nervousness_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_ridicule_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_warmth_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_royalty_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_speaking_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_prison_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_heroic_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_disgust_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_shape_and_size_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_movement_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_ancient_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_wedding_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_terrorism_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_envy_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_achievement_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_surprise_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_anticipation_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_real_estate_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_cheerfulness_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_furniture_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_domestic_work_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_play_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_deception_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_liquid_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_suffering_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_restaurant_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_competing_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_programming_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_negative_emotion_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_exotic_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_party_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_fabric_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_dominant_heirarchical_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_wealthy_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_timidity_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_childish_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_healing_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_listen_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_school_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_order_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_eating_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_water_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_war_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_joy_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_cleaning_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_government_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_clothing_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_help_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_vehicle_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_money_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_air_travel_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_science_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_beach_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_urban_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_sexual_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_tool_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_payment_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_superhero_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_ugliness_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_occupation_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_politeness_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_attractive_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_college_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_family_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_friends_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_anger_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_fire_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_weakness_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_strength_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_home_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_poor_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_gain_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_injury_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_office_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_divine_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_sailing_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_musical_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_dominant_personality_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_hearing_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_confusion_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_rural_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_weapon_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_internet_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_hate_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_technology_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_sympathy_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_fight_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_car_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_hiking_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_pride_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_disappointment_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_anonymity_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_shame_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_violence_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_trust_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_alcohol_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_smell_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_blue_collar_job_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_death_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_feminine_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_medieval_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_journalism_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_farming_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_plant_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_shopping_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_ship_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_religion_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_tourism_empath,sensitivity S3 only,neighbour average (§3.3),False
+c_power_empath,sensitivity S3 only,neighbour average (§3.3),False
+baddies_per_tweet,T,"text-derived (rate, D3)",False
+retweet_share,B,"interaction (rate, D3)",False
+quote_share,B,"interaction (rate, D3)",False
+urls_per_tweet,B,"interaction (rate, D3)",False
+hashtags_per_tweet,B,"interaction (rate, D3)",False
+mentions_per_tweet,B,"interaction (rate, D3)",False
+follower_balance,B+,activity (engineered),False
+favourites_per_status,B+,activity (engineered),True
+amplification,B+,interaction (engineered),False
+targeting,B+,interaction (engineered),False
+burstiness,B+,timing (engineered),False
+reach_asymmetry,B+,network (engineered),False

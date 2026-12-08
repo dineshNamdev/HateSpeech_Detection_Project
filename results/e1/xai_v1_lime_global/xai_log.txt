@@ -1,0 +1,3 @@
+[NbConvertApp] Converting notebook 04_ribeiro_explanations.ipynb to notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+ 92%|==================  | 110/120 [00:11<00:01]        85%|=================   | 117/138 [00:11<00:01]        93%|=================== | 128/138 [00:12<00:00]       [NbConvertApp] Writing 156807 bytes to ../results/e1/xai/04_run.ipynb

@@ -1,0 +1,21 @@
+family,model,scope,pairs,tau,top1
+M1_LR,T,all groups,200,0.8933333333333334,0.93
+M1_LR,T,text groups only,200,0.8933333333333334,0.93
+M1_LR,T+B+,all groups,200,0.7647619047619049,0.91
+M1_LR,T+B+,text groups only,200,0.8533333333333333,0.91
+M2_SVM,T,all groups,200,0.86,0.9
+M2_SVM,T,text groups only,200,0.86,0.9
+M2_SVM,T+B+,all groups,200,0.8133333333333335,0.85
+M2_SVM,T+B+,text groups only,200,0.8466666666666667,0.88
+M3_RF,T,all groups,200,0.88,0.9
+M3_RF,T,text groups only,200,0.88,0.9
+M3_RF,T+B+,all groups,200,0.6552380952380953,0.94
+M3_RF,T+B+,text groups only,200,0.9,0.94
+M4_LGBM,T,all groups,200,0.6199999999999999,0.6
+M4_LGBM,T,text groups only,200,0.6199999999999999,0.6
+M4_LGBM,T+B+,all groups,200,0.5142857142857143,0.555
+M4_LGBM,T+B+,text groups only,200,0.5733333333333334,0.57
+M5_MLP,T,all groups,200,0.9133333333333334,0.89
+M5_MLP,T,text groups only,200,0.9133333333333334,0.89
+M5_MLP,T+B+,all groups,200,0.7057142857142858,0.85
+M5_MLP,T+B+,text groups only,200,0.8066666666666665,0.85

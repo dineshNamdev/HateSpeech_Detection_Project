@@ -1,0 +1,15 @@
+{
+  "tasks": 125,
+  "wall_minutes": 35.67122203263328,
+  "cpu_minutes": 284.62934618673194,
+  "jobs": 8,
+  "cpu_minutes_by_family": {
+    "M1_LR": 23.1,
+    "M2_SVM": 60.6,
+    "M3_RF": 154.8,
+    "M4_LGBM": 43.7,
+    "M5_MLP": 2.4
+  },
+  "main_wall_hours_estimate": 2.9726018360527733,
+  "note": "labels permuted; no scores computed"
+}

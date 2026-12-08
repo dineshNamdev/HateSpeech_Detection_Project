@@ -1,0 +1,88 @@
+{
+  "checks": [
+    {
+      "outer_id": 0,
+      "saved": "9ac04047e42d785d931ef00a9f2d44714767e818ab496704e05adc10bd2ee46f",
+      "rerun": "9ac04047e42d785d931ef00a9f2d44714767e818ab496704e05adc10bd2ee46f",
+      "identical": true,
+      "max_abs_diff": 0.0
+    },
+    {
+      "outer_id": 1,
+      "saved": "5974287a94a85c6b4952e8ca9b3082703dd45dcd1a469f5a1e275204bbfa7e84",
+      "rerun": "5974287a94a85c6b4952e8ca9b3082703dd45dcd1a469f5a1e275204bbfa7e84",
+      "identical": true,
+      "max_abs_diff": 0.0
+    },
+    {
+      "outer_id": 2,
+      "saved": "16ddb83006d268fdab6443f42e45efb5eb6e94cb181769a39d33758044916eb1",
+      "rerun": "16ddb83006d268fdab6443f42e45efb5eb6e94cb181769a39d33758044916eb1",
+      "identical": true,
+      "max_abs_diff": 0.0
+    },
+    {
+      "outer_id": 3,
+      "saved": "07c4387effaaac36b0af85b6a455193e40d842204c69f1aae5d9e0a45b5c7829",
+      "rerun": "07c4387effaaac36b0af85b6a455193e40d842204c69f1aae5d9e0a45b5c7829",
+      "identical": true,
+      "max_abs_diff": 0.0
+    },
+    {
+      "outer_id": 4,
+      "saved": "615fa98dfd1cd5eeafda755192c8fc4bc4148db8d325faacec59ca55df3970e9",
+      "rerun": "615fa98dfd1cd5eeafda755192c8fc4bc4148db8d325faacec59ca55df3970e9",
+      "identical": true,
+      "max_abs_diff": 0.0
+    }
+  ],
+  "run_info": {
+    "python": "3.12.10 (v3.12.10:0cc81280367, Apr  8 2025, 08:46:59) [Clang 13.0.0 (clang-1300.0.29.30)]",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "scipy": "1.18.1",
+    "shap": "0.54.1",
+    "threadpools": [
+      {
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "version": null,
+        "prefix": "libomp",
+        "filepath": "/Users/dev/MS Research/ResearchSetup/.venv/lib/python3.12/site-packages/sklearn/.dylibs/libomp.dylib"
+      },
+      {
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "version": null,
+        "prefix": "libomp",
+        "filepath": "/opt/homebrew/Cellar/libomp/23.1.6/lib/libomp.dylib"
+      }
+    ],
+    "numpy_blas_lapack": {
+      "blas": {
+        "name": "accelerate",
+        "version": "unknown",
+        "detection method": "system"
+      },
+      "lapack": {
+        "name": "accelerate",
+        "version": "unknown",
+        "detection method": "system"
+      }
+    },
+    "master_seed": 20261201,
+    "data_sha256": "9a9df6b01211065625131e7052c09ca6f59690e419367b96376cd8c519c90c53",
+    "notebook": "E1_02_ribeiro_models",
+    "thread_env": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "jobs": 2
+  }
+}

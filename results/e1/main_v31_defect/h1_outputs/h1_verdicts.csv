@@ -1,0 +1,6 @@
+contrast,better,reference,alpha_per_side,gains,losses,verdict
+H1a,T+B,T,0.05,0,1,Behaviour degrades detection
+H1b,T+B,B,0.025,4,0,Supported
+H1c,T+B+,T,0.05,0,1,Behaviour degrades detection
+H1d,T+B+,T+B,0.025,0,0,Not supported (inconclusive)
+H1e,"late(T,B)",T,0.05,0,0,Not supported (inconclusive)

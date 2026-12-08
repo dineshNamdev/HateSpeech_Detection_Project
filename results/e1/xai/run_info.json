@@ -1,0 +1,47 @@
+{
+  "python": "3.12.10 (v3.12.10:0cc81280367, Apr  8 2025, 08:46:59) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "scikit-learn": "1.9.1",
+  "lightgbm": "4.7.0",
+  "scipy": "1.18.1",
+  "shap": "0.54.1",
+  "threadpools": [
+    {
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "version": null,
+      "prefix": "libomp",
+      "filepath": "/Users/dev/MS Research/ResearchSetup/.venv/lib/python3.12/site-packages/sklearn/.dylibs/libomp.dylib"
+    },
+    {
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "version": null,
+      "prefix": "libomp",
+      "filepath": "/opt/homebrew/Cellar/libomp/23.1.6/lib/libomp.dylib"
+    }
+  ],
+  "numpy_blas_lapack": {
+    "blas": {
+      "name": "accelerate",
+      "version": "unknown",
+      "detection method": "system"
+    },
+    "lapack": {
+      "name": "accelerate",
+      "version": "unknown",
+      "detection method": "system"
+    }
+  },
+  "master_seed": 20261201,
+  "data_sha256": "9a9df6b01211065625131e7052c09ca6f59690e419367b96376cd8c519c90c53",
+  "notebook": "E1_04_ribeiro_explanations",
+  "units": 125,
+  "n_perm": 100,
+  "lime_samples": 5000,
+  "all_refits_identical": true,
+  "max_verify_err": 1.8125501100030306e-12
+}

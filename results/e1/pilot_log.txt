@@ -1,0 +1,4 @@
+[NbConvertApp] Making directory ../results/e1/pilot
+[NbConvertApp] Converting notebook 03_ribeiro_models.ipynb to notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 16058 bytes to ../results/e1/pilot/03_pilot_run.ipynb

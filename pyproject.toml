@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thesis-xai"
+version = "1.0.0"
+description = "Shared code for the LJMU MSc thesis 'Behaviour-aware hateful-account detection with explainable AI' (paths, data rules, models, statistics, explanations)"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Dinesh Namdev"}]
+
+[tool.setuptools.packages.find]
+where = ["src"]

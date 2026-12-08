@@ -1,0 +1,49 @@
+{
+  "rows_total": 100386,
+  "accounts_with_tweets": 100009,
+  "annotated_before_D2": 4971,
+  "removed_D2": 19,
+  "modelling_accounts": 4952,
+  "hateful": 542,
+  "normal": 4410,
+  "without_date": 104,
+  "without_date_hateful": 66,
+  "n_lt_10": 12,
+  "n_T": 498,
+  "n_B": 16,
+  "n_Bplus": 22,
+  "transforms_in_scaled_models": {
+    "log1p": [
+      "statuses_count",
+      "followers_count",
+      "followees_count",
+      "favorites_count",
+      "listed_count",
+      "time_diff",
+      "time_diff_median",
+      "betweenness",
+      "favourites_per_status",
+      "c_statuses_count",
+      "c_followers_count",
+      "c_followees_count",
+      "c_favorites_count",
+      "c_listed_count",
+      "c_time_diff",
+      "c_time_diff_median",
+      "c_betweenness"
+    ],
+    "log10(x + 1e-12)": [
+      "eigenvector",
+      "in_degree",
+      "out_degree",
+      "c_eigenvector",
+      "c_in_degree",
+      "c_out_degree"
+    ]
+  },
+  "data_sha256": "9a9df6b01211065625131e7052c09ca6f59690e419367b96376cd8c519c90c53",
+  "prepared_file_sha256": {
+    "ribeiro_model_table.parquet": "351cfc3394e9c72a04efb4e2a79539f8c7b771c4bb1304d77478ad60ffe7993f",
+    "folds.csv": "8b752d74a2c54213ed0fe851c2c96334840aa8e79938855b8ddd3f2628ef8db7"
+  }
+}

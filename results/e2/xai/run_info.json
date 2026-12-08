@@ -1,0 +1,14 @@
+{
+  "notebook": "E2_03_davidson_explanations_hatecheck",
+  "python": "3.12.10 (v3.12.10:0cc81280367, Apr  8 2025, 08:46:59) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "device": "mps",
+  "torch": "2.15.0",
+  "transformers": "5.23.0",
+  "shap": "0.54.1",
+  "explained_tweets": 300,
+  "lime_samples": 5000,
+  "seed": 20261201,
+  "max_abs_diff_reloaded_v_saved": 2.9790496847148518e-08,
+  "shap_all_complete": true
+}

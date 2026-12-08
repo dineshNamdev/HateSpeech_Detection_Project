@@ -1,0 +1,4 @@
+label,tweets,share,mean_tokens,median_tokens,retweet_share,mean_mentions,mean_agreement,unanimous_share
+hate speech,1430,0.058,13.767,13.0,0.183,0.944,0.728,0.184
+offensive,19190,0.774,13.658,13.0,0.265,0.751,0.919,0.748
+neither,4163,0.168,14.702,15.0,0.275,0.845,0.899,0.69

@@ -1,0 +1,17 @@
+{
+  "rows": 24783,
+  "class_counts": {
+    "offensive": 19190,
+    "neither": 4163,
+    "hate speech": 1430
+  },
+  "annotators_per_tweet": {
+    "3": 22807,
+    "4": 211,
+    "6": 1571,
+    "7": 27,
+    "9": 167
+  },
+  "exact_duplicate_texts_after_cleaning": 203,
+  "empty_after_cleaning": 0
+}
